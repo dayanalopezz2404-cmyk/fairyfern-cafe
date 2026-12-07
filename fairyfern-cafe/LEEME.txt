@@ -1,0 +1,15 @@
+FAIRYFERN CAFÉ — SITIO WEB
+
+Archivos:
+- index.html: estructura de la página.
+- styles.css: estilos y adaptación a móviles.
+- script.js: menú móvil y año del pie de página.
+- assets/: fotografías, logotipo, mascota e iconos PNG originales.
+
+ICONOS:
+Los 13 iconos de la lámina proporcionada se separaron en archivos PNG individuales con fondo transparente y se incorporaron en la navegación, la sección de detalles y el área de contacto.
+
+Para probar el sitio, abre index.html en un navegador.
+Para publicarlo gratis, sube todos los archivos y carpetas a un repositorio público de GitHub y activa GitHub Pages desde Settings > Pages.
+
+Nota: los horarios, ubicación y medios de contacto siguen marcados como pendientes porque no se proporcionaron datos reales. Los precios del menú son propuestas ilustrativas.
